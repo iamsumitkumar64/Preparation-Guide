@@ -1,0 +1,388 @@
+*.)
+Learn Python this topic for Django
+1.) Python – Base programming language
+Meta Classes – Advanced Python feature
+ORM – Data-object mapping (e.g., Django ORM, SQLAlchemy)
+SQL – Query language for relational databases
+
+2.) Web Framework
+Django – Main backend web framework
+Django Rest Framework (DRF) – Django-based API toolkit
+Middleware – Request/response processing layers
+Signals – Event hooks for decoupled logic
+
+3.) API Development
+APIs – Interfaces for client/backend communication
+Authentication – User identity handling (e.g., JWT, OAuth)
+Rate Limiting – Control API request frequency
+Caching – Speed up data retrieval (e.g., Redis)
+
+4.) Databases & Search
+Indexing – Optimizing database queries
+Full Text Search – Advanced search within text fields
+ElasticSearch – Distributed search engine
+Redis – In-memory store (also used for caching)
+
+5.) Async & Background Processing
+Task Queues – Offload time-consuming jobs (e.g., Celery)
+RabbitMQ – Message broker for queue systems
+Kafka – Real-time event streaming
+Cron Jobs – Scheduled background tasks
+
+
+
+
+
+
+
+
+*.)
+Follow the following steps to Understand Django
+data = [
+    ["1", "Python", "Core language for backend logic."],
+    ["2", "Django", "Python web framework for full-stack apps."],
+    ["3", "Django Rest Framework (DRF)", "Builds RESTful APIs."],
+    ["4", "ORM", "Django’s database abstraction tool."],
+    ["5", "SQL", "Query language for relational databases."],
+    ["6", "MongoDB", "NoSQL database for Django."],
+    ["7", "Authentication", "Django’s user management system."],
+    ["8", "Full Text Search", "Search functionality (e.g., PostgreSQL, Elastic Search)."],
+    ["9", "Indexing", "Optimizes database queries."],
+    ["10", "Signals", "Event-driven actions in Django."],
+    ["11", "Meta Classes", "Customizes Django models."],
+    ["12", "Middleware", "Processes Django requests/responses."],
+    ["13", "Custom Middleware", "User-defined request logic."],
+    ["14", "Serializers", "Converts data for DRF APIs."],
+    ["15", "Celery", "Asynchronous task queue for Django."],
+    ["16", "Redis", "Caching and task broker."],
+    ["17", "RabbitMQ", "Message queue for Celery."],
+    ["18", "Kafka", "Event streaming platform."],
+    ["19", "Elastic Search", "Advanced search for Django."],
+    ["20", "Scheduling", "Recurring tasks (e.g., Celery Beat)."],
+    ["21", "Rate Limiting", "Controls API request rates."],
+    ["22", "Email", "Sends emails from Django."]
+]
+
+
+
+
+
+
+
+
+
+*.)
+# Extend content with functionality descriptions for each import group
+
+1.) django.db - Models & DB Operations
+-------------------------------------
+from django.db import models               # Define database models
+from django.db import transaction          # Manage database transactions manually
+from django.db.models import Q, F          # Complex lookups (Q) and field referencing (F)
+from django.db.models import Count, Sum    # Aggregation queries
+from django.db.models.signals import post_save, pre_save  # Trigger actions before/after saving models
+
+2.) django.contrib.auth - Authentication & Authorization
+--------------------------------------------------------
+from django.contrib.auth.models import User, Group, Permission   # Built-in user system, groups, and permissions
+from django.contrib.auth import authenticate         # Verify credentials
+from django.contrib.auth import login, logout           # Manage user session login/logout
+from django.contrib.auth.decorators import login_required        # Restrict access to logged-in users (FBVs)
+from django.contrib.auth.decorators import permission_required   # Restrict access based on permissions
+from django.contrib.auth.mixins import LoginRequiredMixin, PermissionRequiredMixin  # Same as above for CBVs
+
+3.) django.shortcuts - View Helpers
+----------------------------------
+from django.shortcuts import render       # Render templates with context
+from django.shortcuts import redirect     # Redirect to another URL/view
+from django.shortcuts import get_object_or_404   # Get an object or return 404 if not found
+
+4.) django.views - Class-Based Views
+-----------------------------------
+from django.views import View                   # Base class for custom class-based views
+from django.views.generic import ListView       # List objects from a queryset
+from django.views.generic import DetailView     # Show details of a single object
+from django.views.generic import CreateView     # Form to create a new object
+from django.views.generic import UpdateView     # Form to update an object
+from django.views.generic import DeleteView     # Confirm and delete an object
+
+5.) django.forms - Forms & ModelForms
+------------------------------------
+from django import forms                 # Create custom forms manually
+from django.forms import ModelForm       # Automatically create forms from models
+
+6.) django.urls - URL Routing & Utilities
+----------------------------------------
+from django.urls import path             # Define URL patterns
+from django.urls import include          # Include other URLconfs
+from django.urls import reverse          # Get URL by view name (for use in code)
+from django.urls import reverse_lazy     # Lazy version of reverse (for use in CBVs)
+
+7.) django.http - HTTP & JSON Responses
+--------------------------------------
+from django.http import HttpResponse       # Return basic HTTP responses
+from django.http import JsonResponse       # Return JSON data (for APIs)
+from django.http import Http404            # Raise 404 error manually
+
+8.) django.utils & Middleware
+----------------------------
+from django.utils.decorators import method_decorator  # Apply decorators to class-based view methods
+from django.middleware.csrf import get_token          # Get CSRF token for manual forms or APIs
+
+9.) django.dispatch - Signals
+----------------------------
+from django.dispatch import receiver      # Connect signal handlers using decorators
+
+10.) django.contrib.admin - Admin Panel
+--------------------------------------
+from django.contrib import admin       # Register models in Django admin interface
+
+
+
+
+
+
+
+
+
+*.)
+Follow the following steps to host your Django Website on Vercel
+
+1.) Form a "vercel.json" named file in project
+
+{
+    "version": 2,
+    "builds": [
+      {
+        "src": "project-name-here/wsgi.py",
+        "use": "@vercel/python",
+        "config": { "maxLambdaSize": "15mb", "runtime": "python3" }
+      },
+      {
+        "src": "build_files.sh",
+        "use": "@vercel/static-build",
+        "config": {
+          "distDir": "staticfiles_build"
+        }
+      }
+    ],
+    "routes": [
+      {
+        "src": "/static/(.*)",
+        "dest": "/static/$1"
+      },
+      {
+        "src": "/(.*)",
+        "dest": "project-name-here/wsgi.py"
+      }
+    ]
+  }
+
+
+2.) Form a "build_files.sh" named file in project
+
+# Use Python 3 explicitly
+pip3 install --upgrade pip
+pip3 install -r requirements.txt
+
+# Collect static files
+python3 manage.py collectstatic --noinput
+
+# Run database migrations
+python3 manage.py makemigrations --noinput
+python3 manage.py migrate --noinput
+
+
+3.) Form a "requirements.txt" named file in project
+
+Use this command in terminal
+-->> pip freeze > requirements.txt
+Note => Also install two dependencies
+		i. psycopg2-binary
+		ii. pymysql (instead of MySQL and mysqlclient )
+		iii. Django version should be less than or equal to 4.2.10
+
+
+4.) Go to project-name/wsgi.py
+
+now at last enter this code 
+-->> app = application
+
+ 
+5.) Go to project-name/settings.py
+
+	i. add this code on top
+		import pymysql
+		pymysql.install_as_MySQLdb()
+    from dotenv import load_dotenv
+    load_dotenv()
+	ii. make changes here
+		DEBUG = False   
+		ALLOWED_HOSTS = ['.vercel.app','127.0.0.1','.now.sh']   
+	iii. this code should be like this
+		STATIC_URL = 'static/'
+		STATICFILES_DIRS = [
+    			os.path.join(BASE_DIR,'static')
+		]
+		STATIC_ROOT = os.path.join(BASE_DIR,'staticfiles_build','static')  
+		MEDIA_URL = 'media/'
+		MEDIA_ROOT = os.path.join(BASE_DIR,'media')
+
+
+6.) Go to project-name/urls.py
+
+	urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+	urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)
+
+
+7.) database connection
+  i.) save all credentials in .env file
+  ii.) save .env in .gitignore
+  i.)settings.py like this =>
+    DATABASES = {
+      'default': {
+        'ENGINE': "django.db.backends.mysql",
+        'NAME': os.getenv("DB_Name"),
+        'USER': os.getenv("DB_User"),
+        'PASSWORD': os.getenv("DB_Password"),
+        'HOST': os.getenv("DB_Host"),
+        'PORT': os.getenv("DB_Port"),
+        
+        # 'ENGINE': 'django.db.backends.sqlite3',
+        # 'NAME': BASE_DIR / 'db.sqlite3',
+      }
+    }
+
+
+
+
+
+
+
+
+
+*.)
+Follow the following steps to Store Image as Binary in MySql
+Image handling in django for vercel only because vercel can't work with media files
+
+1.)
+image_file = request.FILES['image'] 
+# Save image data to the database
+UploadedImage.objects.create(
+  name=image_file.name,
+  base64_image=base64.b64encode(img.read()).decode('utf-8'), #convert in binary form
+)
+obj.save()
+obj = imagestorage.objects.all()
+return render(request,'index.html',{'images':obj})  
+
+
+2.)
+<form action="{% url "" %}" method="post" enctype="multipart/form-data">
+  {% csrf_token %}
+  <input type="file" name="file" accept=".jpeg, .jpg, .png, .pdf">
+  <input type="submit" value="Submit">
+</form>
+{% if images %}
+  {% for img in images %}
+    <p><strong>{{ img.name }}</strong></p>
+    <img src="data:image/png;base64,{{ img.img }}" alt="{{ img.name }}" style="max-width: 300px;">
+    <hr>
+  {% endfor %}
+{% else %}
+  <p>No images uploaded yet.</p>
+{% endif %}
+
+
+
+
+
+
+
+
+
+
+*.)
+Control Flow Tags 
+1.)
+{# Conditional statement to check if a user is authenticated #}
+{% if user.is_authenticated %}
+    <p>Welcome, {{ user.username }}!</p>
+{% else %}
+    <p>Please log in.</p>
+{% endif %}
+
+2.)
+{# Looping through a list or queryset #}
+<ul>
+{% for item in item_list %}
+    <li>{{ item.name }}</li>
+{% endfor %}
+</ul>
+
+3.)
+{# Assigning a value to a variable for use within a block #}
+{% with total=items|length %}
+    <p>You have {{ total }} items in your cart.</p>
+{% endwith %}
+
+4.)
+{# Including another template #}
+{% include 'header.html' %}
+
+5.)
+{# Inheriting from a base template #}
+{% extends 'base.html' %}
+
+6.)
+{# Loading static files (CSS, JavaScript, images) #}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/styles.css' %}">
+
+
+
+
+
+
+
+
+
+*.)
+Template Filters
+
+1.)
+{# Date Formatting #}
+{# Formatting a date to a specific format #}
+{{ my_date|date:"F j, Y" }}  {# Outputs: January 1, 2023 #}
+
+2.)
+{# String Manipulation #}
+{# Getting the length of a string or list #}
+{{ my_list|length }}  {# Outputs the number of items in my_list #}
+
+3.)
+{# Changing case of a string #}
+{{ my_string|lower }}  {# Outputs: hello #}
+{{ my_string|upper }}  {# Outputs: HELLO #}
+
+4.)
+{# Truncating a string to a certain number of words #}
+{{ my_text|truncatewords:30 }}
+
+5.)
+{# Slicing a string or list #}
+{{ my_list|slice:":3" }}  {# Outputs the first three items #}
+
+6.)
+{# Mathematical Operations #}
+{# Adding numbers #}
+{{ value|add:10 }}  {# Adds 10 to value #}
+
+7.)
+{# Providing a default value if the variable is empty #}
+{{ my_variable|default:"Default Value" }}
+
+8.)
+{# Load and use the custom filter in a template #}
+{% load my_filters %}
+{{ 5|multiply:3 }}  {# Outputs: 15 #}

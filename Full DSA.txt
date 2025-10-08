@@ -1,0 +1,194 @@
+👉 These are the core techniques per data structure.
+1. Array
+
+Traversal – Visit each element.
+Insertion – Insert element at given index (O(n)).
+Deletion – Remove element at given index (O(n)).
+Searching – Linear / Binary search.
+Sorting – QuickSort, MergeSort, HeapSort, BubbleSort etc.
+Merging & Splitting – Combine two arrays or break into parts.
+Rotation & Shifting – Left/right shift elements.
+
+2. Linked List
+
+Traversal – Move through nodes using pointers.
+Insertion – At head, tail, or after a given node.
+Deletion – Remove a specific node.
+Searching – Linear search.
+Reversal – Iterative or recursive reversal.
+Merging – Combine two sorted linked lists.
+Detecting loops – Floyd’s Cycle Detection Algorithm.
+
+3. Stack
+
+Push – Insert at top.
+Pop – Remove from top.
+Peek/Top – Access top element.
+Reverse String/Expression – Using stack.
+Expression Evaluation – Postfix, Prefix, Infix conversion.
+Backtracking – Undo operations.
+DFS – Uses stack implicitly.
+
+4. Queue
+
+Enqueue – Insert at rear.
+Dequeue – Remove from front.
+Peek/Front – Access front element.
+Circular Queue Handling – Efficient space usage.
+Priority Queue – Insert based on priority.
+Double-ended Queue (Deque) – Insert/remove from both ends.
+BFS Traversal – Uses queue.
+
+5. Hashing (Hash Table / Hash Map)
+
+Hash Function Design – Division, Multiplication, Universal hashing.
+Collision Handling – Chaining, Open Addressing (Linear, Quadratic, Double Hashing).
+Rehashing – Resize when load factor is high.
+Insertion/Deletion/Search – O(1) average.
+Counting Frequency – Word count, duplicate detection.
+
+6. Heap
+
+Heapify – Maintain heap property.
+Insertion – Bubble up / sift up.
+Deletion – Remove max/min and re-heapify.
+HeapSort – Sorting in O(n log n).
+Priority Queue Implementation – Using heap.
+Kth Largest/Smallest Element – With heap.
+
+7. Tree
+
+Traversal – Inorder, Preorder, Postorder, Level Order.
+Insertion/Deletion – Maintain BST property.
+Searching – Binary search in BST.
+Balancing – AVL Rotations, Red-Black adjustments.
+Lowest Common Ancestor (LCA) – Using recursion or parent pointers.
+Height/Depth calculation.
+Serialization/Deserialization – Store/rebuild tree.
+
+8. Graph
+
+Traversal – BFS, DFS.
+Shortest Path – Dijkstra, Bellman-Ford, Floyd-Warshall.
+Minimum Spanning Tree – Kruskal, Prim.
+Cycle Detection – Union-Find, DFS.
+Topological Sort – Kahn’s Algorithm, DFS-based.
+Connectivity – Strongly connected components (Kosaraju/Tarjan).
+Graph Coloring – Greedy/Backtracking.
+
+9. Trie (Prefix Tree)
+
+Insertion – Add word letter by letter.
+Search – Check word/prefix existence.
+Deletion – Remove word safely.
+Autocomplete – Retrieve all words with given prefix.
+Prefix Matching – Fast lookups.
+Longest Prefix Matching – Used in IP routing.
+
+10. Disjoint Set (Union-Find)
+
+Find – Identify root/representative.
+Union – Merge two sets.
+Path Compression – Optimized find.
+Union by Rank/Size – Balance tree height.
+Connected Components – In graphs.
+
+🔑 Techniques in Data Structures
+1. Array-Based Techniques
+
+Two Pointers – Solve subarray/pair problems efficiently (e.g., 3Sum, container with most water).
+Sliding Window – Maintain a moving window for subarray/sum/substring problems.
+Prefix Sum / Difference Array – Range queries in O(1).
+Kadane’s Algorithm – Maximum subarray sum.
+Moore’s Voting Algorithm – Find majority element in O(n).
+Dutch National Flag – Sort 0s, 1s, 2s.
+Binary Search Variants – First/last occurrence, rotated array, upper/lower bound.
+
+2. Linked List Techniques
+
+Floyd’s Cycle Detection (Tortoise & Hare) – Detect cycle.
+Reversal in Groups – Reverse k nodes at a time.
+Fast & Slow Pointers – Middle node, palindrome check.
+Merge Two Sorted Lists – Used in Merge Sort.
+Skip Pointers / Multi-Level Linked Lists – Faster traversal.
+
+3. Stack Techniques
+
+Monotonic Stack – Next Greater/Smaller Element, Stock Span Problem.
+Balanced Parentheses Check – Valid brackets.
+Expression Parsing – Infix → Postfix (Shunting-yard algorithm).
+Largest Rectangle in Histogram – Stack-based O(n).
+Min Stack / Max Stack – Track min/max in O(1).
+
+4. Queue / Deque Techniques
+
+Sliding Window Maximum – Using deque in O(n).
+Monotonic Queue – Maintain increasing/decreasing order.
+BFS Traversal – Level order in trees/graphs.
+Lru Cache – Implement with deque + hashmap.
+Double-Ended BFS (Bidirectional Search) – Faster shortest path.
+
+5. Hashing Techniques
+
+Frequency Counting – Word count, duplicates.
+Rabin-Karp Algorithm – String matching with rolling hash.
+Two-Sum / Subarray Sum Problems – Store prefix sums in hash.
+Caching – Memoization, LRU/LFU cache.
+Count Distinct Elements in Window – Hash + sliding window.
+
+6. Heap Techniques
+
+HeapSort – Sorting with heapify.
+Kth Largest/Smallest Element – Maintain min/max heap.
+Median of Data Stream – Two heaps approach.
+Top-K Frequent Elements – Frequency + heap.
+Merge K Sorted Lists/Arrays – Min-heap approach.
+
+7. Tree Techniques
+
+DFS Variants – Inorder, Preorder, Postorder.
+BFS (Level Order Traversal) – Queue-based.
+Binary Search Tree (BST) Ops – Insert, delete, search.
+Lowest Common Ancestor (LCA) – Binary lifting, DFS.
+Segment Tree – Range query & update.
+Fenwick Tree (BIT) – Efficient prefix sums.
+Trie in Trees – String storage/search.
+
+8. Graph Techniques
+
+DFS & BFS – Traversals, path finding.
+Dijkstra’s Algorithm – Shortest path (non-negative weights).
+Bellman-Ford – Shortest path (with negative weights).
+Floyd-Warshall – All-pairs shortest path.
+Kruskal / Prim – Minimum Spanning Tree.
+Topological Sorting – Order DAG tasks.
+Union-Find (DSU) – Connected components, cycle detection.
+Tarjan/Kosaraju – Strongly connected components.
+
+9. String Techniques
+
+KMP Algorithm – Efficient pattern matching.
+Z-Algorithm – Substring search.
+Manacher’s Algorithm – Longest palindromic substring.
+Aho-Corasick Automaton – Multi-pattern search.
+Trie Based Search – Auto-complete, prefix matching.
+Rolling Hash (Rabin-Karp) – Substring matching.
+
+10. Dynamic Programming + Data Structures
+
+Sliding Window + DP – Min/Max subarray.
+Kadane + DP – Maximum subarray.
+Knapsack Variants – Memoization + recursion.
+Digit DP – Count numbers with constraints.
+Matrix Chain Multiplication – Interval DP.
+LCS / LIS – Classic DP problems.
+
+✅ So the picture is:
+
+Arrays → Two Pointers, Sliding Window, Moore’s Voting.
+
+Stacks/Queues → Monotonic structures, expression parsing, sliding max.
+
+Trees/Graphs → DFS/BFS, shortest paths, segment tree.
+
+Strings → KMP, Z-algo, Rabin-Karp, Manacher.

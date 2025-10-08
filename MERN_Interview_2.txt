@@ -1,0 +1,201 @@
+HTML
+
+What is HTML and its basic structure?
+
+Difference between inline and block elements.
+
+What is the difference between <id> and <class>?
+
+What are semantic tags in HTML?
+
+What are meta tags and their uses?
+
+How does the browser parse an HTML page?
+
+CSS
+
+Difference between relative, absolute, fixed, and sticky positioning.
+
+Difference between inline, internal, and external CSS.
+
+What is the difference between em, rem, %, and px units?
+
+Difference between flexbox and grid layout.
+
+What are pseudo-elements and pseudo-classes?
+
+Difference between relative and absolute paths in CSS.
+
+How does z-index work?
+
+JavaScript
+
+Difference between var, let, and const.
+
+What are closures in JavaScript?
+
+Difference between synchronous and asynchronous programming.
+
+What is event delegation?
+
+Difference between == and ===.
+
+What are promises and async/await?
+
+Difference between null, undefined, and NaN.
+
+What is hoisting in JavaScript?
+
+What is the difference between shallow copy and deep copy?
+
+How does JavaScript handle memory management (garbage collection)?
+
+What is the difference between call, apply, and bind methods?
+
+Explain event bubbling and capturing.
+
+What is debouncing and throttling?
+
+Node.js
+
+What is Node.js and how is it different from traditional back-end technologies?
+
+What is the event loop in Node.js?
+
+Explain middleware in Express.js.
+
+Difference between CommonJS and ES modules.
+
+How do you handle errors in Node.js applications?
+
+What is the difference between process.nextTick() and setImmediate()?
+
+How do streams work in Node.js?
+
+What is clustering in Node.js?
+
+React
+
+What are React hooks and why are they used?
+
+Difference between functional and class components.
+
+What is the Virtual DOM and how does it improve performance?
+
+Difference between useState and useReducer.
+
+What is React Context API?
+
+Difference between props and state.
+
+What are controlled and uncontrolled components?
+
+What is React reconciliation?
+
+What is the purpose of keys in React lists?
+
+Explain lazy loading in React.
+
+OOPS
+
+What are the four pillars of Object-Oriented Programming?
+
+Difference between abstraction and encapsulation.
+
+What is polymorphism? Give examples.
+
+Difference between method overloading and method overriding.
+
+Explain inheritance with an example.
+
+What is constructor overloading?
+
+What is multiple inheritance and how is it handled?
+
+DSA
+
+What is the difference between an array and a linked list?
+
+Explain stack and queue with real-life examples.
+
+What is a hash table and how does it work?
+
+Difference between BFS and DFS.
+
+Explain binary search and its time complexity.
+
+What is dynamic programming? Give an example.
+
+What is recursion and where is it useful?
+
+Difference between linear and binary search.
+
+What is a heap and where is it used?
+
+Explain quicksort and mergesort.
+
+Logic Building
+
+Write logic to reverse a string without using inbuilt functions.
+
+How do you find the largest and smallest number in an array?
+
+Write a program to check if a number is prime.
+
+How do you detect a palindrome string or number?
+
+Implement Fibonacci series using recursion.
+
+Write a program to count vowels and consonants in a string.
+
+Find the factorial of a number using recursion and iteration.
+
+Testing
+
+What is the difference between unit testing, integration testing, and end-to-end testing?
+
+What are mocks and stubs in testing?
+
+What is test-driven development (TDD)?
+
+Difference between manual and automated testing.
+
+Explain Jest or Mocha in JavaScript testing.
+
+What is continuous integration testing?
+
+Networking
+
+Difference between HTTP and HTTPS.
+
+What is DNS and how does it work?
+
+Explain the difference between TCP and UDP.
+
+What is REST API and how does it work?
+
+Difference between GET, POST, PUT, PATCH, and DELETE requests.
+
+What are cookies, sessions, and tokens?
+
+What is CORS and how does it work?
+
+What is WebSocket and how is it different from HTTP?
+
+Miscellaneous
+
+What is Git and why is it used?
+
+Difference between Git and GitHub.
+
+What are environment variables?
+
+What is the difference between SQL and NoSQL databases?
+
+What is Docker and why is it used?
+
+What is Agile methodology?
+
+What is CI/CD pipeline?
+
+What is cloud computing?
